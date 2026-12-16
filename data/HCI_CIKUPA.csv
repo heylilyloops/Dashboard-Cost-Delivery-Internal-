@@ -21388,7 +21388,7 @@ DETERMINE",SATELITE,TAT,Prof Fee,Sewa Armada,Jarak,Key2,Value/CBM,Est Value Bara
 261201C103,HCI,12/1/2026,CDELC,A8703ZE,Jakarta Barat,Jabodetabek,Solar,15.68,Customer,11,3.89,11.0,10,150124,806512,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:46 ,472000,184388,113,,,,,35.36%,,E07083,E00743,Tuesday,2,HIT
 261201C104,HCI,12/1/2026,CDELC,A8712XA,Jakarta Barat,Jabodetabek,Solar,11.9,Customer,11,9.26,11.0,8,98420,715717,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:54 ,472000,145297,96,,,,,84.18%,,E03263,E02155,Tuesday,2,HIT
 261201C094,HCI,12/1/2026,CDELC,A8713XA,Jakarta Pusat,Jabodetabek,Solar,13.81,Customer,5,4.54,11.0,4,153408,770705,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:28 ,472000,145297,118,,,,,41.27%,,E02719,E01215,Tuesday,2,HIT
-261201C271,HCI,,CDELC,A8744XA,Tangerang,Jabodetabek,Solar,166664,Customer,22,11.0,11.0,16,0,#DIV/0!,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,14:37 ,0,#DIV/0!,670662,,,,,100.00%,,E02168,E07022,,,46356.85208
+261201C271,HCI,,CDELC,A8744XA,Tangerang,Jabodetabek,,,Customer,22,11.0,11.0,16,0,#DIV/0!,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,14:37 ,0,#DIV/0!,670662,,,,,100.00%,,E02168,E07022,,,46356.85208
 261201C115,HCI,12/1/2026,CDELC,A8747XA,Tangerang,Jabodetabek,Solar,10.35,Customer,15,4.85,11.0,8,97380,714677,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:15 ,472000,145297,75,,,,,44.09%,,139041,138156,Tuesday,2,HIT
 261201C098,HCI,12/1/2026,CDELC,A8849ZA,Jakarta Selatan,Jabodetabek,Solar,18.42,Customer,15,3.57,11.0,13,242756,872329,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,12:07 ,472000,157573,140,,,,,32.45%,,E00426,145810,Tuesday,2,HIT
 261201C279,HCI,12/1/2026,CDELC,A8865ZW,Tangerang,Jabodetabek,Solar,9.72,Customer,6,8.2,11.0,6,92000,498864,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,4:53 ,236000,170864,68,,,,,74.55%,,E02275,E02278,Tuesday,2,HIT
@@ -22482,98 +22482,96 @@ DETERMINE",SATELITE,TAT,Prof Fee,Sewa Armada,Jarak,Key2,Value/CBM,Est Value Bara
 261214X059,HCI,12/14/2026,CONT-40,A8570VD,Serang,Banten,Solar,15.21,Other Delivery,1,52.0,52.0,1,159428,395428,,,CONT-40,Internal,,DALAM KOTA,,,,,REGULAR,Dacron,NON SATELIT,19:38 ,236000,,61,,,,,100.00%,,E06109,,Monday,1,HIT
 261214X060,HCI,12/14/2026,CDDLC,A8150VC,Serang,Banten,Solar,9.94,Other Delivery,1,13.0,16.0,1,123592,622925,,,CDD LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Dacron,NON SATELIT,19:04 ,118000,381333,67,,,,,81.25%,,E03474,,Monday,1,HIT
 261214X068,HCI,12/14/2026,OPERASIONAL,B1578HFA,Tangerang,Jabodetabek,Pertalite,4.53,Other Delivery,1,1.0,5.0,1,62300,360145,,,MIN VAN OPS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,1:45 ,236000,61845,51,,,,,20.00%,,E03270,,Monday,1,HIT
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
-,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
+261215C088,HCI,12/15/2026,CDELC,A8712XA,Bogor,Jabodetabek,Solar,22.38,Customer,17,5.13,11.0,12,264684,881981,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,11:36 ,472000,145297,191,,,,,46.64%,,E03263,E02155,Tuesday,2,HIT
+261215C089,HCI,12/15/2026,CDELC,A8619WX,Bogor,Jabodetabek,Solar,24.91,Customer,13,4.51,11.0,7,269388,886282,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,11:52 ,472000,144894,185,,,,,41.00%,,E00426,145810,Tuesday,2,HIT
+261215C090,HCI,12/15/2026,CDELC,A8442VD,Jakarta Timur,Jabodetabek,Solar,25.92,Customer,16,6.1,11.0,15,308756,780756,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,12:34 ,472000,,205,,,,,55.45%,,E02541,E06234,Tuesday,2,HIT
+261215C091,HCI,12/15/2026,CDELC,A8496ZH,Bekasi,Jabodetabek,Solar,35.53,Customer,12,9.99,11.0,12,378104,1055789,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Cikande,NON SATELIT,9:51 ,472000,205685,330,,,,,90.82%,,E02536,E00578,Tuesday,2,HIT
+261215C092,HCI,12/15/2026,CDELC,A8874ZF,Jakarta Timur,Jabodetabek,Solar,33.7,Customer,16,10.44,11.0,12,406160,1083845,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,14:19 ,472000,205685,262,,,,,94.91%,,E00689,E04610,Tuesday,2,HIT
+261215C093,HCI,12/15/2026,CDELC,A8471YX,Jakarta Selatan,Jabodetabek,Solar,14.05,Customer,7,1.48,11.0,4,137040,752012,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,10:55 ,472000,142972,110,,,,,13.45%,,E03472,E03258,Tuesday,2,HIT
+261215C094,HCI,12/15/2026,CDELC,A8506VC,Sukabumi,Jawa Barat,Solar,38.83,Customer,1,5.23,11.0,1,366044,1138044,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Cikande,NON SATELIT,13:25 ,472000,300000,308,,,,,47.55%,,E02638,150160,Tuesday,2,HIT
+261215C095,HCI,12/15/2026,CDELC,A8747XA,Jakarta Pusat,Jabodetabek,Solar,12.73,Customer,5,0.56,11.0,5,128064,509361,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,7:20 ,236000,145297,108,,,,,5.09%,,139041,E06957,Tuesday,2,HIT
+261215C096,HCI,12/15/2026,CDELC,A8607ZF,Jakarta Selatan,Jabodetabek,Solar,16.26,Customer,9,4.86,11.0,8,208568,886253,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,10:27 ,472000,205685,128,,,,,44.18%,,E02154,E07077,Tuesday,2,HIT
+261215C097,HCI,12/15/2026,CDELC,A8713XA,Jakarta Selatan,Jabodetabek,Solar,14.33,Customer,9,5.09,11.0,8,163944,781241,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:04 ,472000,145297,115,,,,,46.27%,,E00287,E02157,Tuesday,2,HIT
+261215C098,HCI,12/15/2026,CDELC,B9013SCF,Jakarta Selatan,Jabodetabek,Solar,20.51,Customer,14,5.33,11.0,13,242968,885034,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,11:58 ,472000,170066,138,,,,,48.45%,,E06406,E00473,Tuesday,2,HIT
+261215C099,HCI,12/15/2026,CDELC,A8744XA,Jakarta Selatan,Jabodetabek,Solar,15.59,Customer,5,1.49,11.0,4,217012,597906,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,8:04 ,236000,144894,143,,,,,13.55%,,E02168,E07022,Tuesday,2,HIT
+261215C100,HCI,12/15/2026,CDELC,A8514VC,Jakarta Barat,Jabodetabek,Solar,12.37,Customer,16,4.72,11.0,9,133616,605616,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,8:25 ,472000,,94,,,,,42.91%,,E02760,E05556,Tuesday,2,HIT
+261215C102,HCI,12/15/2026,CDELC,A8914VB,Jakarta Barat,Jabodetabek,Solar,20.03,Customer,16,5.83,11.0,15,196704,954404,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,10:53 ,472000,285700,137,,,,,53.00%,,E02280,E02974,Tuesday,2,HIT
+261215C103,HCI,12/15/2026,CDELC,A8043ZX,Bogor,Jabodetabek,Solar,14.68,Customer,17,8.01,11.0,12,165824,779618,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:38 ,472000,141794,117,,,,,72.82%,,147242,E01215,Tuesday,2,HIT
+261215C104,HCI,12/15/2026,CDELC,A8074VC,Tangerang,Jabodetabek,Solar,21.26,Customer,14,9.61,11.0,13,203568,961268,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,12:03 ,472000,285700,124,,,,,87.36%,,E07083,E03476,Tuesday,2,HIT
+261215C105,HCI,12/15/2026,CDELC,A8996ZD,Tangerang,Jabodetabek,Solar,21.92,Customer,19,8.44,11.0,11,260056,916444,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,10:32 ,472000,184388,122,,,,,76.73%,,E02981,E06895,Tuesday,2,HIT
+261215C106,HCI,12/15/2026,CDELC,A8359ZA,Tangerang,Jabodetabek,Solar,19.59,Customer,23,6.29,11.0,14,193212,822785,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,11:51 ,472000,157573,129,,,,,57.18%,,E06946,E06407,Tuesday,2,HIT
+261215C107,HCI,12/15/2026,CDELC,B9017SCF,Tangerang,Jabodetabek,Solar,16.69,Customer,17,4.61,11.0,13,206992,528025,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,19:04 ,236000,85033,115,,,,,41.91%,,E02719,136418,Tuesday,2,HIT
+261215C108,HCI,12/15/2026,CDELC,A8078VC,Tangerang,Jabodetabek,Solar,23.3,Customer,40,8.31,11.0,17,227440,699440,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,10:29 ,472000,,155,,,,,75.55%,,142131,E03498,Tuesday,2,HIT
+261215C109,HCI,12/15/2026,CDELC,A8616XY,Tangerang,Jabodetabek,Solar,12.46,Customer,11,8.14,11.0,8,84500,698294,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,23:13 ,472000,141794,83,,,,,74.00%,,E02982,E02539,Tuesday,2,HIT
+261215C110,HCI,12/15/2026,CDELC,A8277VD,Tangerang,Jabodetabek,Solar,14.04,Customer,22,9.74,11.0,14,142472,614472,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,11:46 ,472000,,97,,,,,88.55%,,E00946,139284,Tuesday,2,HIT
+261215C111,HCI,12/15/2026,CDELC,A8512VC,Tangerang,Jabodetabek,Solar,14.23,Customer,13,9.69,11.0,12,135264,907264,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,8:15 ,472000,300000,108,,,,,88.09%,,E03268,133909,Tuesday,2,HIT
+261215C112,HCI,12/15/2026,CDELC,A8767ZA,Tangerang,Jabodetabek,Solar,15.03,Customer,12,6.98,11.0,12,155704,785277,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,23:10 ,472000,157573,103,,,,,63.45%,,E02986,E00812,Tuesday,2,HIT
+261215C113,HCI,12/15/2026,CDELC,A8703ZE,Tangerang,Jabodetabek,Solar,17.65,Customer,16,3.42,11.0,12,169520,825908,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,12:27 ,472000,184388,121,,,,,31.09%,,E06435,E03554,Tuesday,2,HIT
+261215C114,HCI,12/15/2026,CDELC,A8470VC,Tangerang,Jabodetabek,Solar,15.92,Customer,17,8.29,11.0,13,123756,895756,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:41 ,472000,300000,114,,,,,75.36%,,E02547,E03551,Tuesday,2,HIT
+261215C115,HCI,12/15/2026,CDELC,A8077VC,Tangerang,Jabodetabek,Solar,11.53,Customer,32,8.54,11.0,11,100904,858604,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,8:24 ,472000,285700,79,,,,,77.64%,,E02987,E03256,Tuesday,2,HIT
+261215C116,HCI,12/15/2026,CDELC,A8187YX,Tangerang,Jabodetabek,Solar,14.91,Customer,16,6.46,11.0,12,111388,726360,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,19:32 ,472000,142972,102,,,,,58.73%,,E02989,E02377,Tuesday,2,HIT
+261215C118,HCI,12/15/2026,CDELC,A8096VC,Serang,Banten,Solar,21.42,Customer,16,9.81,11.0,13,220156,977856,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:24 ,472000,285700,151,,,,,89.18%,,E02834,E00744,Tuesday,2,HIT
+261215C119,HCI,12/15/2026,CDELC,A8471VC,Cilegon,Banten,Solar,25.23,Customer,21,7.18,11.0,9,273064,1045064,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:52 ,472000,300000,191,,,,,65.27%,,E02546,E03477,Tuesday,2,HIT
+261215C129,HCI,12/15/2026,CDELC,A8865ZW,Pandeglang,Banten,Solar,30.14,Customer,5,3.05,11.0,4,275000,917864,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:58 ,472000,170864,226,,,,,27.73%,,143066,E05310,Tuesday,2,HIT
+261215C161,HCI,12/15/2026,CDELC,A8477VC,Jakarta Pusat,Jabodetabek,Solar,12.08,Customer,1,11.0,11.0,1,154144,690144,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,6:59 ,236000,300000,97,,,,,100.00%,,E02980,E02973,Tuesday,2,HIT
+261215C162,HCI,12/15/2026,CDELC,A8101VC,Jakarta Selatan,Jabodetabek,Solar,12.93,Customer,1,11.0,11.0,1,149924,907624,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,10:10 ,472000,285700,89,,,,,100.00%,,E00427,135319,Tuesday,2,HIT
+261215C233,HCI,12/15/2026,CDELC,A8495ZH,Jakarta Selatan,Jabodetabek,Solar,21.67,Customer,11,9.02,11.0,8,285856,963541,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Cikande,NON SATELIT,5:34 ,472000,205685,196,,,,,82.00%,,E02842,E00746,Tuesday,2,HIT
+261215C305,HCI,12/15/2026,CDELC,B9937SCF,Jakarta Barat,Jabodetabek,Solar,15.35,Customer,12,2.6,11.0,8,180380,836768,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,12:11 ,472000,184388,121,,,,,23.64%,,147131,E02212,Tuesday,2,HIT
+261215C308,HCI,12/15/2026,CDELC,A8144ZH,Pandeglang,Banten,Solar,20.66,Customer,8,5.86,11.0,4,230988,805831,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:58 ,472000,102843,181,,,,,53.27%,,E00756,145812,Tuesday,2,HIT
+261215C309,HCI,12/15/2026,CDELC,A8494ZY,Bogor,Jabodetabek,Solar,25.91,Customer,3,2.76,11.0,3,183188,798160,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:21 ,472000,142972,195,,,,,25.09%,,E00815,E02553,Tuesday,2,HIT
+261215C310,HCI,12/15/2026,CDELC,A8097VC,Tangerang,Jabodetabek,Solar,7.79,Customer,11,6.36,11.0,9,98472,856172,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,8:09 ,472000,285700,57,,,,,57.82%,,E03267,147887,Tuesday,2,HIT
+261215C311,HCI,12/15/2026,CDELC,B9017SCF,Tangerang,Jabodetabek,Solar,6.73,Customer,23,6.54,11.0,9,70264,391297,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,1:48 ,236000,85033,46,,,,,59.45%,,E02719,136418,Tuesday,2,HIT
+261215C312,HCI,12/15/2026,CDELC,A8901ZW,Tangerang,Jabodetabek,Solar,12.52,Customer,17,7.26,11.0,13,109000,721895,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:31 ,472000,140895,85,,,,,66.00%,,E02652,E03257,Tuesday,2,HIT
+261215C313,HCI,12/15/2026,CDELC,A8465ZT,Tangerang,Jabodetabek,Solar,11.16,Customer,7,5.16,11.0,7,99888,572356,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,2:00 ,236000,236468,77,,,,,46.91%,,E02168,E07022,Tuesday,2,HIT
+261215C314,HCI,12/15/2026,CDELC,A8541ZH,Tangerang,Jabodetabek,Solar,13.63,Customer,11,3.09,10.0,11,120184,797869,,,CDE,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,21:43 ,472000,205685,116,,,,,30.90%,,E06894,145809,Tuesday,2,HIT
+261215C315,HCI,12/15/2026,PICKUP,A8905VB,Tangerang,Jabodetabek,Pertalite,7.08,Customer,2,3.0,3.0,2,113300,399567,,,PICKUP,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,6:56 ,236000,50267,93,,,,,100.00%,,E02542,E00641,Tuesday,2,HIT
+261215C316,HCI,12/15/2026,CDELC,A8510VC,Tangerang,Jabodetabek,Solar,15.04,Customer,7,6.41,11.0,6,133272,605272,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,9:03 ,472000,,123,,,,,58.27%,,E00034,E07158,Tuesday,2,HIT
+261215C317,HCI,12/15/2026,CDELC,B9402SDA,Tangerang,Jabodetabek,Solar,10.24,Customer,8,7.0,7.0,8,86632,703526,,,CDE PICK UP,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:41 ,472000,144894,82,,,,,100.00%,,E02274,E03534,Tuesday,2,HIT
+261215C318,HCI,12/15/2026,CDELC,A8542ZH,Tangerang,Jabodetabek,Solar,9.05,Customer,7,7.0,7.0,7,61540,626153,,,CDE PICK UP,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,6:44 ,472000,92613,61,,,,,100.00%,,E02275,E02278,Tuesday,2,HIT
+261215C319,HCI,12/15/2026,CDELC,A8542ZH,Tangerang,Jabodetabek,Solar,9.39,Customer,6,6.4,7.0,6,63852,392465,,,CDE PICK UP,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,3:10 ,236000,92613,64,,,,,91.43%,,139041,E06957,Tuesday,2,HIT
+261215C321,HCI,12/15/2026,CDELC,A8544ZH,Tangerang,Jabodetabek,Solar,11.44,Customer,5,6.28,10.0,5,153292,492135,,,CDE,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,0:08 ,236000,102843,102,,,,,62.80%,,E02843,136416,Tuesday,2,HIT
+261215C322,HCI,12/15/2026,CDELC,A8502ZH,Tangerang,Jabodetabek,Solar,13.44,Customer,15,8.42,11.0,11,181392,741077,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,6:44 ,354000,205685,116,,,,,76.55%,,E04727,E02972,Tuesday,2,HIT
+261215C323,HCI,12/15/2026,CDELC,A8519VC,Tangerang,Jabodetabek,Solar,20.41,Customer,22,10.86,11.0,20,204788,976788,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,11:53 ,472000,300000,152,,,,,98.73%,,E02846,E00810,Tuesday,2,HIT
+261215C328,HCI,12/15/2026,CDELC,A8189ZV,Bogor,Jabodetabek,Solar,21.91,Customer,5,7.26,11.0,2,191988,897263,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:55 ,472000,233275,150,,,,,66.00%,,E02171,136409,Tuesday,2,HIT
+261215C331,HCI,12/15/2026,CDELC,A8518VC,Tangerang,Jabodetabek,Solar,9.21,Customer,15,11.0,11.0,7,81128,553128,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,17:54 ,472000,,66,,,,,100.00%,,E00574,150161,Tuesday,2,HIT
+261215C333,HCI,12/15/2026,CDELC,A8607VD,Tangerang,Jabodetabek,Solar,4.26,Customer,4,5.35,11.0,3,45968,281968,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,0:00 ,236000,,71,,,,,48.64%,,E05638,133907,Tuesday,2,HIT
+261215C367,HCI,12/15/2026,CDELC,A8543ZH,Tangerang,Jabodetabek,,,Customer,4,3.73,7.0,4,,421225,,,CDE PICK UP,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,6:52 ,236000,185225,-363189,,,,,53.29%,,E02980,E02973,Tuesday,2,HIT
+261215C368,HCI,12/15/2026,CDELC,A8651XY,Jakarta Selatan,Jabodetabek,Solar,16.24,Customer,2,9.0,11.0,2,209000,822794,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Cikande,NON SATELIT,0:51 ,472000,141794,143,,,,,81.82%,,E07144,E00743,Tuesday,2,HIT
+261215C369,HCI,12/15/2026,CDELC,A8053ZX,Jakarta Selatan,Jabodetabek,Solar,14.32,Customer,2,11.0,11.0,2,196000,809794,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Cikande,NON SATELIT,0:45 ,472000,141794,143,,,,,100.00%,,E02845,E02975,Tuesday,2,HIT
+261215C371,HCI,12/15/2026,CDELC,A8278VD,Jakarta Timur,Jabodetabek,Solar,21.68,Customer,4,10.72,11.0,4,293924,765924,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Cikande,NON SATELIT,6:41 ,472000,,211,,,,,97.45%,,E03266,146580,Tuesday,2,HIT
+261215C377,HCI,12/15/2026,CDELC,B9941SCF,Jakarta Selatan,Jabodetabek,Solar,27.76,Customer,17,9.22,11.0,15,409768,1066156,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Cikande,NON SATELIT,23:50 ,472000,184388,228,,,,,83.82%,,E06880,E02551,Tuesday,2,HIT
+261215C379,HCI,12/15/2026,CDELC,A8144ZH,Tangerang,Jabodetabek,Solar,24.33,Customer,5,2.13,11.0,5,236444,811287,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,3:18 ,472000,102843,173,,,,,19.36%,,E02984,E02376,Tuesday,2,HIT
+261215C380,HCI,12/15/2026,CDELC,A8514VC,Jakarta Timur,Jabodetabek,Solar,19.57,Customer,3,6.76,11.0,3,220576,692576,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,1:50 ,472000,,154,,,,,61.45%,,E03163,E04331,Tuesday,2,HIT
+261215C381,HCI,12/15/2026,PICKUP,A8140ZV,Tangerang,Jabodetabek,Pertalite,10.41,Customer,6,1.42,3.0,4,133100,703525,,,PICKUP,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,4:34 ,472000,98425,104,,,,,47.33%,,E03164,E02158,Tuesday,2,HIT
+261215C382,HCI,12/15/2026,PICKUP,A8905VB,Tangerang,Jabodetabek,Pertalite,5.03,Customer,2,3.0,3.0,2,50300,336567,,,PICKUP,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,3:09 ,236000,50267,35,,,,,100.00%,,E02542,E00641,Tuesday,2,HIT
+261215C385,HCI,12/15/2026,CDELC,A8487VC,Tangerang,Jabodetabek,Solar,14.32,Customer,9,2.7,11.0,7,197876,733876,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,1:37 ,236000,300000,92,,,,,24.55%,,E06859,E06468,Tuesday,2,HIT
+261215C387,HCI,12/15/2026,CDDLC,A8231VD,Tangerang,Jabodetabek,Solar,23.96,Customer,9,2.88,16.0,9,259428,259428,,,CDD LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,8:21 ,0,,183,,,,,18.00%,,,,Tuesday,2,HIT
+261215C392,HCI,12/15/2026,CDELC,A8544ZH,Bogor,Jabodetabek,Solar,11.31,Customer,1,1.92,10.0,1,148908,487751,,,CDE,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,4:28 ,236000,102843,112,,,,,19.20%,,E02843,136416,Tuesday,2,HIT
+261215C393,HCI,12/15/2026,CDELC,A8233VC,Jakarta Pusat,Jabodetabek,Solar,52.51,Customer,6,11.0,11.0,5,635068,1402568,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,17:35 ,472000,295500,385,,,,,100.00%,,E00828,E02552,Tuesday,2,HIT
+261215C394,HCI,12/15/2026,CDELC,A8485ZH,Jakarta Pusat,Jabodetabek,Solar,12.67,Customer,1,11.0,11.0,1,147156,588841,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,7:26 ,236000,205685,112,,,,,100.00%,,E06859,E06468,Tuesday,2,HIT
+261215C395,HCI,12/15/2026,CDELC,A8607VD,Jakarta Pusat,Jabodetabek,Solar,11.44,Customer,1,11.0,11.0,1,196292,432292,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,7:41 ,236000,,115,,,,,100.00%,,E05638,133907,Tuesday,2,HIT
+261215C197,HCI,12/15/2026,CDELC,A8280VD,Tangerang,Jabodetabek,Solar,7.4,Customer,10,5.28,11.0,4,94320,212320,,,CDE LONG CHASSIS,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,4:13 ,118000,,52,,,,,48.00%,,E04727,,Tuesday,2,HIT
+261215H010,HCI,12/15/2026,WINGBOX,A8121VB,Bogor,Jabodetabek,Solar,37.49,HUB,103,42.0,42.0,1,353932,1191499,,,WINGBOX,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,4:34 ,236000,601567,175,,,,,100.00%,,E06433,,Tuesday,2,HIT
+261215H011,HCI,12/15/2026,CDDLC,A8149VC,Bogor,Jabodetabek,Solar,26.83,HUB,55,13.85,16.0,2,337444,923911,,,CDD LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Cikande,NON SATELIT,1:00 ,236000,350467,189,,,,,86.56%,,E03262,,Tuesday,2,HIT
+261215H014,HCI,12/15/2026,CDDLC,A8275VD,Jakarta Utara,Jabodetabek,Solar,15.65,HUB,37,16.0,16.0,4,245420,481420,,,CDD LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:41 ,236000,,120,,,,,100.00%,,E03265,,Tuesday,2,HIT
+261215H038,HCI,12/15/2026,CDDLC,B9939SCF,Bogor,Jabodetabek,Solar,16.92,HUB,11,4.92,16.0,1,201056,621444,,,CDD LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,3:01 ,236000,184388,170,,,,,30.75%,,E02277,,Tuesday,2,HIT
+261215H039,HCI,12/15/2026,CDDLC,A8231VD,Jakarta Utara,Jabodetabek,Solar,21.84,HUB,10,2.49,16.0,1,361512,597512,,,CDD LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,23:40 ,236000,,174,,,,,15.56%,,E02162,,Tuesday,2,HIT
+261215H108,HCI,12/15/2026,CDDLC,A8150VC,Jakarta Utara,Jabodetabek,Solar,13.88,HUB,6,3.36,16.0,2,227384,1226051,,,CDD LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,3:45 ,236000,762667,117,,,,,21.00%,,E03474,,Tuesday,2,HIT
+261215O002,HCI,12/15/2026,CONT-40,A8064VB,Bekasi,Jabodetabek,Solar,58.04,Other Delivery/Cikande,10,50.09,52.0,1,515172,1284405,,,CONT-40,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,5:33 ,236000,533233,199,,,,,96.33%,,E06109,,Tuesday,2,HIT
+261215O003,HCI,12/15/2026,CONT-40,A8570VD,Bekasi,Jabodetabek,,,Satelite,109,41.63,52.0,2,,0,,,CONT-40,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,SATELIT,6:34 ,0,,93,,,,,80.06%,,,,Tuesday,2,HIT
+261215O011,HCI,12/15/2026,WINGBOX,A8120VB,Bekasi,Jabodetabek,Solar,38.01,Satelite,9,9.37,42.0,1,361468,1199035,,,WINGBOX,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,SATELIT,7:38 ,236000,601567,203,,,,,22.31%,,E02548,,Tuesday,2,HIT
+261215O012,HCI,12/15/2026,FUSO,A8495YX,Bekasi,Jabodetabek,Solar,61.82,Satelite,43,24.5,34.0,1,579376,1163134,,,FUSO,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,SATELIT,6:33 ,236000,347758,242,,,,,72.06%,,E02354,,Tuesday,2,HIT
+261215O013,HCI,12/15/2026,WINGBOX,B9071BEN,Serang,Banten,Solar,15.32,Other Delivery/Cikande,1,34.0,42.0,1,160176,578959,,,WINGBOX,Internal,,DALAM KOTA,,,,,REGULAR,Cikande,NON SATELIT,23:29 ,118000,300783,56,,,,,80.95%,,E03552,,Tuesday,2,HIT
+261215O014,HCI,12/15/2026,WINGBOX,B9067BEN,Serang,Banten,Solar,13.76,Other Delivery/Cikande,1,34.0,42.0,1,149568,869135,,,WINGBOX,Internal,,DALAM KOTA,,,,,REGULAR,Cikande,NON SATELIT,23:36 ,118000,601567,48,,,,,80.95%,,E03552,,Tuesday,2,HIT
+261215O015,HCI,12/15/2026,WINGBOX,B9071BEN,Serang,Banten,Solar,16.5,Satelite,1,34.0,42.0,1,168200,704983,,,WINGBOX,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,SATELIT,10:54 ,236000,300783,56,,,,,80.95%,,E03270,,Tuesday,2,HIT
+261215O016,HCI,12/15/2026,CDDLC,,Serang,Banten,,,Other Delivery/Cikande,1,16.0,16.0,1,,236000,,,CDD LONG CHASSIS,Internal,,DALAM KOTA,,,,,REGULAR,Cikande,NON SATELIT,3:15 ,236000,,-372998,,,,,100.00%,,E03470,,Tuesday,2,HIT
+261215X036,HCI,12/15/2026,OPERASIONAL,B2203UBJ,Bekasi,Jabodetabek,Pertalite,15.81,Other Delivery,1,1.0,5.0,1,299000,535000,,,MIN VAN OPS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,5:26 ,236000,,177,,,,,20.00%,,E07084,,Tuesday,2,HIT
+261215X037,HCI,12/15/2026,OPERASIONAL,B1578HFA,Jakarta Barat,Jabodetabek,Pertalite,11.59,Other Delivery,3,3.0,5.0,3,177400,537090,,,MIN VAN OPS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,5:22 ,236000,123690,129,,,,,60.00%,,E02273,,Tuesday,2,HIT
+261215X056,HCI,12/15/2026,CONT-40,A8086VB,Tangerang,Jabodetabek,Solar,14.2,Other Delivery,1,42.0,52.0,1,116560,885793,,,CONT-40,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,5:26 ,236000,533233,31,,,,,80.77%,,E04850,,Tuesday,2,HIT
+261215X068,HCI,12/15/2026,CONT-40,A8570VD,Serang,Banten,Solar,18.24,Other Delivery,1,52.0,52.0,1,162032,398032,,,CONT-40,Internal,,DALAM KOTA,,,,,REGULAR,Dacron,NON SATELIT,3:49 ,236000,,58,,,,,100.00%,,E00809,,Tuesday,2,HIT
+261215X070,HCI,12/15/2026,OPERASIONAL,B2685UBI,Tangerang,Jabodetabek,Pertalite,11.71,Other Delivery,1,1.0,5.0,1,185100,518333,,,MIN VAN OPS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,5:27 ,236000,97233,135,,,,,20.00%,,E00755,,Tuesday,2,HIT
+261215X072,HCI,12/15/2026,PICKUP,A8647VB,Jakarta Pusat,Jabodetabek,Pertalite,10.96,Other Delivery,,3.0,3.0,1,153600,726133,,,PICKUP,Internal,,DALAM KOTA,,,,,NON REGULAR,Non Cikande,NON SATELIT,9:41 ,472000,100533,116,,,,,100.00%,,E02276,E02379,Tuesday,2,HIT
+261215X087,HCI,12/15/2026,OPERASIONAL,B2203UBJ,Bekasi,Jabodetabek,Pertalite,15.1,Other Delivery,1,1.0,5.0,1,313000,549000,,,MIN VAN OPS,Internal,,DALAM KOTA,,,,,REGULAR,Non Cikande,NON SATELIT,7:55 ,236000,,182,,,,,20.00%,,E03264,,Tuesday,2,HIT
 ,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
 ,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
 ,,,#N/A,,#N/A,#N/A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#DIV/0!,,,,,,
