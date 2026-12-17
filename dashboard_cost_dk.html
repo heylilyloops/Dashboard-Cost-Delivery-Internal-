@@ -62,6 +62,7 @@ body{font-family:var(--fn);background:var(--bg);color:var(--tx);display:flex;min
 .upd-badge{background:var(--acc-l);color:var(--acc);padding:3px 10px;border-radius:5px;font-size:11px;font-weight:600;font-family:var(--mo);}
 .btn-ref{display:flex;align-items:center;gap:4px;padding:5px 12px;border:1px solid var(--bdr);background:var(--sur);color:var(--tx2);border-radius:6px;font-size:12px;cursor:pointer;transition:all .15s;font-family:var(--fn);}
 .btn-ref:hover{border-color:var(--acc);color:var(--acc);}
+.btn-ref:disabled{opacity:.45;cursor:not-allowed;border-color:var(--bdr);color:var(--tx3);}
 
 /* PAGES */
 .page{display:none;flex:1;padding:16px 18px 40px;flex-direction:column;gap:14px;}
@@ -114,7 +115,7 @@ body{font-family:var(--fn);background:var(--bg);color:var(--tx);display:flex;min
 
 /* TABLE */
 .table-card{background:var(--sur);border:1px solid var(--bdr);border-radius:10px;overflow:hidden;}
-.table-top{padding:14px 16px 0;}
+.table-top{padding:14px 16px 0;display:flex;align-items:center;gap:12px;}
 .table-title{font-size:13px;font-weight:700;}
 .table-tabs{display:flex;padding:0 16px;margin-top:8px;border-bottom:1px solid var(--bdr);overflow-x:auto;}
 .tab-btn{padding:7px 13px;background:transparent;border:none;border-bottom:2px solid transparent;color:var(--tx3);font-size:12px;font-weight:500;cursor:pointer;white-space:nowrap;transition:all .15s;font-family:var(--fn);margin-bottom:-1px;}
@@ -287,7 +288,7 @@ th.dv,td.dv{border-left:2px solid var(--bdr);}
       </div>
 
       <div class="table-card">
-        <div class="table-top"><div class="table-title">Detail per Jalur</div></div>
+        <div class="table-top"><div class="table-title">Detail per Jalur</div><button class="btn-ref" id="btn-csv" onclick="exportJalurCSV()" title="Download tabel sesuai site, filter, tab, dan urutan yang sedang tampil">↓ Export CSV</button></div>
         <div class="table-tabs">
           <button class="tab-btn active" onclick="setTab('',this)">Semua</button>
           <button class="tab-btn" onclick="setTab('Customer',this)">Customer</button>
@@ -998,6 +999,8 @@ function renderOlf(rows){
 function renderTable(rows){
   let sorted=[...rows].sort((a,b)=>sasc?a[skey]-b[skey]:b[skey]-a[skey]);
   if(skey==='jalur')sorted=[...rows].sort((a,b)=>sasc?a.jalur.localeCompare(b.jalur):b.jalur.localeCompare(a.jalur));
+  tblRows=sorted;
+  document.getElementById('btn-csv').disabled=!sorted.length;
   const tb=document.getElementById('tbody');
   if(!sorted.length){tb.innerHTML=`<tr><td colspan="25" class="empty">Tidak ada data</td></tr>`;return;}
   tb.innerHTML=sorted.map(r=>`<tr>
@@ -1028,6 +1031,36 @@ function renderTable(rows){
     <td class="dv">${fmt2(tavgkm)}</td><td>${fmt2(tavgltr>0?tavgkm/tavgltr:0)}</td>
     <td>${fmt(t.jarak>0?t.cost/t.jarak:0)}</td>
   </tr>`;
+}
+
+// EXPORT CSV - DETAIL PER JALUR (urutan kolom = urutan header tabel)
+let tblRows=[];
+const CSV_COLS=[['Jalur','jalur'],['Trip','trip'],['DO','do'],['DP','dp'],['CBM','cbm'],['OLF%','olf'],
+  ['DO/DP','dodp'],['DO/Trip','dotrip'],['DP/Trip','avgdp'],['CBM/DO','cbmdo'],['CBM/DP','cbmdp'],
+  ['UJP/Trip','ujptrip'],['VR/Trip','vrtrip'],['MPP/Trip','mpptrip'],['Total UJP','tujp'],['Total VR','tvr'],['Total MPP','tmpp'],
+  ['Total Cost','cost'],['Cost/Trip','ctrip'],['Cost/DO','cdo'],['Cost/DP','cdp'],['Cost/CBM','ccbm'],
+  ['Avg KM','avgkm'],['KM/Liter','kmltr'],['Cost/KM','costkm']];
+function jalurTotal(rows){
+  const s=k=>rows.reduce((a,r)=>a+r[k],0),dv=(a,b)=>b>0?a/b:0;
+  const trip=s('trip'),dO=s('do'),dp=s('dp'),cbm=s('cbm'),cost=s('cost'),ujp=s('_ujp'),vr=s('_vr'),mpp=s('_mpp'),km=s('_jarak'),fuel=s('_fuel');
+  const cap=rows.reduce((a,r)=>a+(r.olf>0?r.cbm/r.olf:0),0);
+  return{jalur:'TOTAL',trip,do:dO,dp,cbm,olf:dv(cbm,cap),cost,dodp:dv(dO,dp),dotrip:dv(dO,trip),avgdp:dv(dp,trip),
+    cbmdo:dv(cbm,dO),cbmdp:dv(cbm,dp),ujptrip:dv(ujp,trip),vrtrip:dv(vr,trip),mpptrip:dv(mpp,trip),tujp:ujp,tvr:vr,tmpp:mpp,
+    ctrip:dv(cost,trip),cdo:dv(cost,dO),cdp:dv(cost,dp),ccbm:dv(cost,cbm),avgkm:dv(km,trip),kmltr:dv(km,fuel),costkm:dv(cost,km)};
+}
+function exportJalurCSV(){
+  if(!tblRows.length)return;
+  const esc=v=>/[",\r\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;
+  const cell=(r,k)=>k==='jalur'?esc(r.jalur):Number.isFinite(r[k])?String(+(k==='olf'?r[k]*100:r[k]).toFixed(2)):'';
+  const lines=[CSV_COLS.map(c=>c[0]).join(','),...[...tblRows,jalurTotal(tblRows)].map(r=>CSV_COLS.map(c=>cell(r,c[1])).join(','))];
+  // Nama file mencatat site, tab, dan filter yang aktif
+  const v=id=>document.getElementById(id)?.value||'';
+  const from=v('f-from'),to=v('f-to');
+  const name=['Detail Jalur',curSite==='all'?'Semua Site':SITES[curSite].label,ttab,v('f-ship'),v('f-del'),v('f-kat'),v('f-arm'),v('f-bu'),
+    from||to?(from||'awal')+' sd '+(to||'akhir'):'Semua Periode'].filter(Boolean).join('_').replace(/[^\w.-]+/g,'-')+'.csv';
+  const url=URL.createObjectURL(new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv;charset=utf-8;'}));
+  const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 
 // COST TREND PAGE
