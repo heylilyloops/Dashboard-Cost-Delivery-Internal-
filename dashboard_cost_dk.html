@@ -666,6 +666,9 @@ function parseCSV(t){
   return result;
 }
 
+// Kolom Month kosong di MASTER (formula belum ditarik) -> isi dari Delivery Date
+function fillMonth(r){if(!r['Month']){const d=pd(r['Delivery Date']);if(d&&!isNaN(d))r['Month']=String(d.getMonth()+1);}}
+
 async function loadSite(id){
   const s=SITES[id];
   const el=document.getElementById('st-'+id);
@@ -677,7 +680,7 @@ async function loadSite(id){
     if(!res.ok)throw new Error('HTTP '+res.status);
     let rows=parseCSV(await res.text());
     if(s.owner)rows=rows.filter(r=>r['OWNER']===s.owner);
-    rows.forEach(r=>{r._siteId=id;r._bu=getBULabel(id,r['OWNER']);});
+    rows.forEach(r=>{r._siteId=id;r._bu=getBULabel(id,r['OWNER']);fillMonth(r);});
     allData[id]=rows;
     if(el)el.textContent='✓';
   }catch(e){
@@ -699,7 +702,7 @@ async function loadSite2025(id){
     if(!res.ok)throw new Error('HTTP '+res.status);
     let rows=parseCSV(await res.text());
     if(s.owner)rows=rows.filter(r=>r['OWNER']===s.owner);
-    rows.forEach(r=>{r._siteId=id;});
+    rows.forEach(r=>{r._siteId=id;fillMonth(r);});
     allData2025[id]=rows;
   }catch(e){
     allData2025[id]=[];
@@ -1002,7 +1005,7 @@ function renderTable(rows){
   tblRows=sorted;
   document.getElementById('btn-csv').disabled=!sorted.length;
   const tb=document.getElementById('tbody');
-  if(!sorted.length){tb.innerHTML=`<tr><td colspan="25" class="empty">Tidak ada data</td></tr>`;return;}
+  if(!sorted.length){tb.innerHTML=`<tr><td colspan="25" class="empty">Tidak ada data</td></tr>`;document.getElementById('tfoot').innerHTML='';return;}
   tb.innerHTML=sorted.map(r=>`<tr>
     <td>${r.jalur}</td><td>${fmt(r.trip)}</td><td>${fmt(r.do)}</td><td>${fmt(r.dp)}</td>
     <td>${Math.round(r.cbm).toLocaleString('id-ID')}</td>
