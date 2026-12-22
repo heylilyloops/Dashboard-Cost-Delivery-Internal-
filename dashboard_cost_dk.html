@@ -616,7 +616,7 @@ const fmt2=n=>Number.isFinite(n)?n.toFixed(2):'—';
 const pct=n=>Number.isFinite(n)?(n*100).toFixed(1)+'%':'—';
 const pctFmt=n=>Number.isFinite(n)?(n*100).toFixed(1)+'%':'—';
 const pn=v=>{const n=parseFloat(String(v).replace(/,/g,''));return isNaN(n)?0:n;};
-const pd=s=>{if(!s)return null;const p=s.split('/');if(p.length===3){const a=+p[0],b=+p[1],y=+p[2];if(y>1000)return new Date(y,a-1,b);return new Date(y+2000,a-1,b);}return new Date(s);};
+const pd=s=>{if(!s)return null;s=s.replace(/\s+\d{1,2}:\d{2}(:\d{2})?$/,'');const p=s.split('/');if(p.length===3){const a=+p[0],b=+p[1],y=+p[2];if(y>1000)return new Date(y,a-1,b);return new Date(y+2000,a-1,b);}return new Date(s);};
 const oc=v=>v>=.75?'green':v>=.5?'amber':'red';
 
 function parseCSV(t){
@@ -799,7 +799,7 @@ function setQuick(type,val){
   activeQuick=type==='month'?'m'+val:type;
   const today=new Date();
   if(type==='all'){document.getElementById('f-from').value='';document.getElementById('f-to').value='';}
-  else if(type==='mtd'){const y=today.getFullYear(),m=String(today.getMonth()+1).padStart(2,'0');document.getElementById('f-from').value=`${y}-${m}-01`;document.getElementById('f-to').value=today.toISOString().split('T')[0];}
+  else if(type==='mtd'){const y=today.getFullYear(),m=String(today.getMonth()+1).padStart(2,'0');document.getElementById('f-from').value=`${y}-${m}-01`;document.getElementById('f-to').value=`${y}-${m}-${String(today.getDate()).padStart(2,'0')}`;}
   else if(type==='month'){const y=today.getFullYear(),m=String(+val).padStart(2,'0'),ld=new Date(y,+val,0).getDate();document.getElementById('f-from').value=`${y}-${m}-01`;document.getElementById('f-to').value=`${y}-${m}-${String(ld).padStart(2,'0')}`;}
   buildQuickBtns();renderOverview();
 }
@@ -851,7 +851,7 @@ function getFil(){
     if(arm&&r['Type Armada']!==arm)return false;
     if(bu&&r._bu!==bu)return false;
     const d=pd(r['Delivery Date']);
-    if(from&&d&&d<new Date(from))return false;
+    if(from&&d&&d<new Date(from+'T00:00:00'))return false;
     if(to&&d&&d>new Date(to+'T23:59:59'))return false;
     return true;
   });
@@ -1087,7 +1087,7 @@ function getTrendFil(){
     if(kat&&r['Kategori']!==kat)return false;
     if(arm&&r['Type Armada']!==arm)return false;
     const d=pd(r['Delivery Date']);
-    if(from&&d&&d<new Date(from))return false;
+    if(from&&d&&d<new Date(from+'T00:00:00'))return false;
     if(to&&d&&d>new Date(to+'T23:59:59'))return false;
     return true;
   });
@@ -1131,7 +1131,7 @@ function setTrendQuick(type,val){
   activeTrendQuick=type==='month'?'m'+val:type;
   const today=new Date();
   if(type==='all'){document.getElementById('tf-from').value='';document.getElementById('tf-to').value='';}
-  else if(type==='mtd'){const y=today.getFullYear(),m=String(today.getMonth()+1).padStart(2,'0');document.getElementById('tf-from').value=`${y}-${m}-01`;document.getElementById('tf-to').value=today.toISOString().split('T')[0];}
+  else if(type==='mtd'){const y=today.getFullYear(),m=String(today.getMonth()+1).padStart(2,'0');document.getElementById('tf-from').value=`${y}-${m}-01`;document.getElementById('tf-to').value=`${y}-${m}-${String(today.getDate()).padStart(2,'0')}`;}
   else if(type==='month'){const y=today.getFullYear(),m=String(+val).padStart(2,'0'),ld=new Date(y,+val,0).getDate();document.getElementById('tf-from').value=`${y}-${m}-01`;document.getElementById('tf-to').value=`${y}-${m}-${String(ld).padStart(2,'0')}`;}
   buildTrendQuickBtns();renderTrendPage();
 }
@@ -1498,7 +1498,7 @@ function getFilByRange(from,to){
     if(kat&&r['Kategori']!==kat)return false;
     if(arm&&r['Type Armada']!==arm)return false;
     const d=pd(r['Delivery Date']);if(!d)return false;
-    if(from&&d<new Date(from))return false;
+    if(from&&d<new Date(from+'T00:00:00'))return false;
     if(to&&d>new Date(to+'T23:59:59'))return false;
     return true;
   });
